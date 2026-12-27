@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Что получает агент после восстановления диалога"
 description: "Проверка смены инструкции в Goose и два отдельных вопроса о восстановлении в интерфейсах."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-model-input"
 ---
 
 # Что получает агент после восстановления диалога

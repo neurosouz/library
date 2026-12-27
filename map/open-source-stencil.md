@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Две проверки Stencil, которые ещё можно продолжить"
 description: "Задержка окружения в Tern и цена снижения фоновой нагрузки omp в памяти."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-conditions"
 ---
 
 # Две проверки Stencil, которые ещё можно продолжить

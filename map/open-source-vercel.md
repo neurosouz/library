@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Почему 37 успешных тестов могли пропустить ошибку"
 description: "Как разделить два источника истории Vercel AI SDK и проверить, какой вариант попал в выпуск."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-model-input"
 ---
 
 # Почему 37 успешных тестов могли пропустить ошибку

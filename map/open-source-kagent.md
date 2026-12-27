@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Что делать с истёкшим запуском kagent"
 description: "Как разделили отсутствие задания, потерю его идентификатора и тайм-аут отмены."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-lost-answer"
 ---
 
 # Что делать с истёкшим запуском kagent

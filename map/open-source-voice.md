@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Слышит ли агент интонацию и где теряется время"
 description: "Две проверки на синтетическом звуке, запросы разрешений в macOS и границы вывода о клиенте."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-model-input"
 ---
 
 # Слышит ли агент интонацию и где теряется время

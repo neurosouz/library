@@ -2,7 +2,7 @@
 type: "Question"
 title: "Когда ещё один тест полезен автору?"
 description: "Проверяем, какие ошибки в меню быстрого доступа пропустят два успешных теста."
-x-nsz-parent: "open-source"
+x-nsz-parent: "open-source-conditions"
 x-nsz-short: "Польза нового теста"
 ---
 
