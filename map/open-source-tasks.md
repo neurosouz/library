@@ -2,7 +2,7 @@
 type: "Practice"
 title: "AMEP. От двух запусков одной задачи до приглашения прислать тесты"
 description: "Пять требований, два последовательных исправления и три проверки на настоящем MCP SDK."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-lost-answer"
 ---
 
 # AMEP. От двух запусков одной задачи до приглашения прислать тесты

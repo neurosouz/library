@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Когда отказаться от задачи и перейти к чужому PR"
 description: "Два отбора в vLLM, третий поиск по двум проектам и выбор между реализацией и независимым опытом."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-handoff"
 ---
 
 # Когда отказаться от задачи и перейти к чужому PR

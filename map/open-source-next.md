@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Продолжить сейчас"
 description: "Задание агенту на одно чтение свежих источников и критерий выбора следующего опыта."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-handoff"
 ---
 
 # Продолжить сейчас

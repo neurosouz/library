@@ -2,7 +2,7 @@
 type: "Topic"
 title: "Как мы искали полезный вклад в open source"
 description: "История четырёх дней от голосового сообщения до правок спецификации, принятого исправления и открытых вопросов."
-x-nsz-parent: "open-source"
+x-nsz-parent: "open-source-handoff"
 ---
 
 # Как мы искали полезный вклад в open source

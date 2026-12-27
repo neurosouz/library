@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Почему рамку поиска в omp оставили в покое"
 description: "291 случай в tmux, два похожих эффекта и граница между отрицательным результатом и опровержением."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-conditions"
 ---
 
 # Почему рамку поиска в omp оставили в покое

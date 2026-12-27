@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Как увидеть потерю истории без запуска модели"
 description: "Три опубликованные проверки отделяют рендеринг, грамматику и фактическую генерацию."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-model-input"
 ---
 
 # Как увидеть потерю истории без запуска модели

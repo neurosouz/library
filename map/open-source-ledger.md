@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Что действительно отправили и где появился ответ"
 description: "Даты и прямые ссылки на 13 комментариев, один отчёт и один PR с тестами."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-handoff"
 ---
 
 # Что действительно отправили и где появился ответ

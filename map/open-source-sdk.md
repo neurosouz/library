@@ -2,7 +2,7 @@
 type: "Practice"
 title: "Поток оборвался. Что получит приложение"
 description: "В TypeScript ожидание зависит от версии протокола, в Python прогресс иногда приходит дважды."
-x-nsz-parent: "open-source-history"
+x-nsz-parent: "open-source-lost-answer"
 ---
 
 # Поток оборвался. Что получит приложение
