@@ -5,6 +5,7 @@ description: "Как по двум отчётам восстановить ре�
 x-nsz-parent: "memory"
 x-nsz-repository: "https://github.com/insearcher/meatmap-history"
 x-nsz-root: "wiki/"
+x-nsz-short: "История разработки Meat Map"
 ---
 
 # История разработки Meat Map

@@ -3,7 +3,7 @@ type: "Topic"
 title: "Вклад в open source с агентом"
 description: "Как найти в обсуждении открытого проекта вопрос, на который можно ответить проверкой."
 x-nsz-parent: "research"
-x-nsz-short: "Open source"
+x-nsz-short: "Вклад в open source"
 ---
 
 # Вклад в open source с агентом
