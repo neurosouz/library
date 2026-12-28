@@ -3,6 +3,7 @@ type: "Practice"
 title: "Поток оборвался. Что получит приложение"
 description: "В TypeScript ожидание зависит от версии протокола, в Python прогресс иногда приходит дважды."
 x-nsz-parent: "open-source-lost-answer"
+x-nsz-short: "Обрыв потока в MCP SDK"
 ---
 
 # Поток оборвался. Что получит приложение

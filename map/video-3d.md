@@ -5,6 +5,7 @@ description: "Как поручить агенту сборку 3D-сцены и
 x-nsz-parent: "automation"
 x-nsz-repository: "https://github.com/neurosouz/3d-video"
 x-nsz-root: "wiki/"
+x-nsz-short: "3D-видео с ИИ"
 ---
 
 # 3D-видео с ИИ

@@ -2,8 +2,8 @@
 type: "Practice"
 title: "Как проверить мониторинг с Beszel перед ночной сборкой"
 description: "Планируем сбор на нескольких машинах и решаем, когда агенту стоит отложить следующую задачу."
-x-nsz-parent: "infra"
-x-nsz-short: "План с Beszel"
+x-nsz-parent: "machine-load"
+x-nsz-short: "Сбор метрик с Beszel"
 ---
 
 # Как проверить мониторинг с Beszel перед ночной сборкой

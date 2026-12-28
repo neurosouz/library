@@ -3,6 +3,7 @@ type: "Practice"
 title: "Как вопрос о Skills привёл к исправлению Tachyon"
 description: "Первоначальная гипотеза не подтвердилась, а два клиента по-разному разобрали один ответ."
 x-nsz-parent: "open-source-conditions"
+x-nsz-short: "Неполный ответ сервера Tachyon"
 ---
 
 # Как вопрос о Skills привёл к исправлению Tachyon
