@@ -38,4 +38,4 @@ x-nsz-short: "Голос и интонация"
 
 Дальше возник вопрос, как отличить неудачный запрос от пропавшей работы. [Отмена в kagent](open-source-kagent.md) даёт первый пример.
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Контекст модели](open-source-model-input.md) · [История вкладов](open-source-history.md)

@@ -45,4 +45,4 @@ x-nsz-short: "Двойной запуск задачи в AMEP"
 
 Дополнительные случаи и передача тестов разобраны в [продолжении истории AMEP](open-source-retries.md).
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Обрывы и повторы запросов](open-source-lost-answer.md) · [История вкладов](open-source-history.md)
