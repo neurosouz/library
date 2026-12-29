@@ -41,4 +41,4 @@ x-nsz-short: "Готовность опыта к передаче"
 
 Контрастные примеры дают [приглашённые тесты AMEP](open-source-tasks.md), [отложенная проверка Python](open-source-sdk.md) и [исправление по отчёту Tachyon](open-source-skills.md).
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Выбор задач и передача опыта](open-source-handoff.md) · [История вкладов](open-source-history.md)

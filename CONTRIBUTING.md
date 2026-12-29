@@ -10,7 +10,7 @@
 |---|---|
 | Формулировку вопроса, переход по карте, инструкцию или пример в библиотеке | [library](https://github.com/neurosouz/library) · [Оставить отзыв](https://github.com/neurosouz/library/issues) |
 | Правило проверки BTC, расчёт или текст самого исследования | [market-research](https://github.com/neurosouz/market-research) · [Сообщить о расхождении](https://github.com/neurosouz/market-research/issues) |
-| Установку или работу Автора и Рецензента | [plugins](https://github.com/neurosouz/plugins) · [Описать проблему](https://github.com/neurosouz/plugins/issues) |
+| Установку плагина, поиск по задаче, подготовку или проверку вклада | [plugins](https://github.com/neurosouz/plugins) · [Описать проблему](https://github.com/neurosouz/plugins/issues) |
 
 Посмотри открытые и закрытые Issues и PR, чтобы не повторить чужую работу. Можно дополнить существующее обсуждение или открыть Issue в нужном проекте. Для первого PR в библиотеку отдельный Issue не нужен. У других проектов свои правила и лицензии.
 

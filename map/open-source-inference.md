@@ -49,4 +49,4 @@ x-nsz-short: "История диалога в vLLM и llama.cpp"
 
 [Ответили в ветке ревью с телом запроса](https://github.com/vllm-project/vllm/pull/68267#discussion_r4991814408). На 22 декабря оба проверенных PR vLLM и вопрос llama.cpp открыты. Для повтора сначала сравни вершины и заголовки. Совпадение длины последовательности ещё не гарантирует совпадения токенов.
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Контекст модели](open-source-model-input.md) · [История вкладов](open-source-history.md)

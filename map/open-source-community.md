@@ -33,4 +33,4 @@ x-nsz-short: "Выбор сообщества"
 
 Такой отбор даёт кандидатов, но не статистику вероятности приёма. Владелец разрешил начать с [Goose](open-source-goose.md) и [omp](open-source-terminal.md). Затем проверили [Worktrunk и Parallel Code](open-source-worktrees.md), вернулись к [Tern и потреблению памяти omp](open-source-stencil.md). Репутация сообщества не служила причиной отправлять слабый результат.
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Выбор задач и передача опыта](open-source-handoff.md) · [История вкладов](open-source-history.md)

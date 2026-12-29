@@ -46,4 +46,4 @@ x-nsz-short: "Окружение Tern и память omp"
 
 Сначала стоит исследовать стоимость профилировщика. Отключение очистки расходует заметно больше памяти. На 22 декабря вышла [19.8.9](https://github.com/can1357/oh-my-pi/releases/tag/v19.8.9). Файл профилировщика в [19.8.6](https://github.com/can1357/oh-my-pi/blob/d2bc257862d32a378efb5d776714949235aa3153/packages/tui/src/diag/loop-sampler.ts#L82-L108) и [19.8.9](https://github.com/can1357/oh-my-pi/blob/c6884ae630a67e6ab7d59ebdab70db0f51e171da/packages/tui/src/diag/loop-sampler.ts#L82-L108) совпал. Остальная сборка могла измениться. Числа относятся только к старому выпуску и архитектуре стенда. Для продолжения потребуется отдельно согласованный повтор на свежей сборке.
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Проверка инструментов](open-source-conditions.md) · [История вкладов](open-source-history.md)

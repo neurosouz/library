@@ -8,7 +8,9 @@ x-nsz-short: "Передача тестов в AMEP"
 
 # AMEP. Что принял автор и чего пока нет в основной ветке
 
-Эта часть продолжает [опыт с паузой](open-source-tasks.md). У задачи есть статус, у работы есть результат, у внешнего действия может быть подтверждение. Каждая из этих трёх вещей меняется в своё время.
+**Три теста приняли в рабочую ветку.** 22 декабря 2026 года [PR #246](https://github.com/stafordtituss/amep/pull/246) вошёл в `mcp-evidence-task`. На 29 декабря [файл тестов](https://github.com/stafordtituss/amep/blob/79488e6acafc4d51dacbadbd7b89f3c215df098a/packages/mcp-evidence/test/tasks-in-memory.test.mjs) есть в этой ветке. В `main` его ещё нет, [PR #171](https://github.com/stafordtituss/amep/pull/171) открыт.
+
+[В первом опыте](open-source-tasks.md) два запроса создали две задачи. Здесь проверяем, как узнать, что произошло после потери ответа. Статус задачи, результат работы и подтверждение внешнего действия могут появиться в разное время.
 
 ## Передача тестов 20 декабря
 
@@ -18,7 +20,7 @@ x-nsz-short: "Передача тестов в AMEP"
 - Из девяти групп общих проверок восемь завершились успешно. `mutation.py --check` превысил 152 секунды с файлом и без него, затем 900 секунд с файлом. Итог остался неизвестным. В Node 22 команда тестирования каталога дала одинаковую ошибку и на базе, поэтому перечисляли тестовые файлы явно.
 - Автор добавил [16 проверок чисел и вызовов без эффектов](https://github.com/stafordtituss/amep/blob/92f3c50b3657b4bd3ba15f4876f5ce5791fbce2e/packages/mcp-evidence/test/no-effects-and-numbers.test.mjs). На [92f3c50](https://github.com/stafordtituss/amep/commit/92f3c50b3657b4bd3ba15f4876f5ce5791fbce2e) без изменений файла повторили матрицу пакета. Для обеих версий Node на SDK 2.6.0 прошло 96/96, на 2.5.0 прошло 93 и пропущено 3. Общий набор на этой базе не повторяли.
 
-Владелец отдельно одобрил адрес, файл и текст. В [PR #246](https://github.com/stafordtituss/amep/pull/246) передан один файл с тремя тестами, раскрыта помощь Codex. [Коммит 9b58ab7](https://github.com/stafordtituss/amep/commit/9b58ab7418cf334a8ee5d8312a4b15b0c11944ba) направлен в `mcp-evidence-task`. На 22 декабря ревью и комментариев в PR нет. [Packages](https://github.com/stafordtituss/amep/actions/runs/50664859504) и [Conformance](https://github.com/stafordtituss/amep/actions/runs/50664859496) имеют `action_required` и по нулю заданий. Эти запуски не дают результата тестирования. [Родительский PR #171](https://github.com/stafordtituss/amep/pull/171) в `main` тоже открыт. Проверка файла у себя, принятие в рабочую ветку и включение в основной проект — три разные отметки.
+Владелец отдельно одобрил адрес, файл и текст. В [PR #246](https://github.com/stafordtituss/amep/pull/246) передан один файл с тремя тестами, раскрыта помощь Codex. [Коммит 9b58ab7](https://github.com/stafordtituss/amep/commit/9b58ab7418cf334a8ee5d8312a4b15b0c11944ba) направлен в `mcp-evidence-task`. На момент первой сверки 22 декабря в PR ещё не было ревью и комментариев. [Packages](https://github.com/stafordtituss/amep/actions/runs/50664859504) и [Conformance](https://github.com/stafordtituss/amep/actions/runs/50664859496) имеют `action_required` и по нулю заданий. Эти запуски не дают результата тестирования. В тот же день в 17:58 UTC PR приняли.
 
 ## Отдельные опыты, не вошедшие в PR
 
@@ -48,4 +50,4 @@ x-nsz-short: "Передача тестов в AMEP"
 
 Владелец отказался от ещё одного сообщения, которое только подтвердило бы ожидаемое. Повторное испытание после перезапуска, со сбоем сохранения и с одновременными повторами на новой версии остаётся за пределами этих четырёх опытов.
 
-[К маршруту](open-source-history.md) · [Продолжить сейчас](open-source-next.md)
+[Первый опыт с AMEP](open-source-tasks.md) · [История вкладов](open-source-history.md)
